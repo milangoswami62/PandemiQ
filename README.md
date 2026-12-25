@@ -3,7 +3,7 @@
 PandemiQ forecasts next month's dengue cases in each of Kerala's 14 districts, in India. It
 compares XGBoost with a simple baseline, "next month equals last month".
 
-Built by [Milan Goswami](https://github.com/milangoswami62) and [Sunil Dhakad](https://github.com/sunildhakad01). Also published as [EpiSense](https://github.com/sunildhakad01/EpiSense).
+Built by [Milan Goswami](https://github.com/milangoswami62) and [Sunil Dhakad](https://github.com/sunildhakad01). 
 
 ![PandemiQ showing the Thiruvananthapuram forecast](docs/screenshot.png)
 
